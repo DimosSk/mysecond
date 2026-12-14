@@ -1,3 +1,6 @@
-.ilias {
-    text-size-adjust: calc(23px);
+.clear{
+    text-decoration: none;
+}
+.dotted{
+    text-decoration: dotted;
 }
